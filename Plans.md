@@ -4,7 +4,7 @@
 
 * PDBViewer https://gitlab.igem.org/2025/munich/-/blob/main/src/components/PDBViewer.astro?ref_type=heads
 * Zoomable ImageContainer https://gitlab.igem.org/2025/munich/-/blob/main/src/components/ImageContainer.astro?ref_type=heads
-
+* HP Timeline https://2025.igem.wiki/dtu-denmark/human-practices 
 
 ## Maybe
 
@@ -19,8 +19,68 @@
 * milestones timeline https://2025.igem.wiki/msp-maastricht/milestones / https://gitlab.igem.org/2025/msp-maastricht/-/blob/main/src/pages/project/milestone/Milestone.tsx?ref_type=heads 
 * Other image zoom style https://gitlab.igem.org/2025/msp-maastricht/-/blob/main/src/components/ui/CDNImage.tsx?ref_type=heads / https://2025.igem.wiki/msp-maastricht/contribution
 * Other Sidebar https://2025.igem.wiki/msp-maastricht/lab-book / https://gitlab.igem.org/2025/msp-maastricht/-/blob/main/src/components/Sidebar.tsx?ref_type=heads 
-* Donut diagram https://2025.igem.wiki/msp-maastricht/human-practices / https://gitlab.igem.org/2025/msp-maastricht/-/blob/main/src/components/DonutChart.tsx?ref_type=heads
 
+### Quotes 
+
+* with link https://2025.igem.wiki/marburg/drug-delivery
+
+### Galleries 
+
+* https://2025.igem.wiki/ashesighana/gallery
+* https://2024.igem.wiki/marburg/team/season-gallery#
+
+### Charts and diagrams 
+
+* Donut diagram https://2025.igem.wiki/msp-maastricht/human-practices / https://gitlab.igem.org/2025/msp-maastricht/-/blob/main/src/components/DonutChart.tsx?ref_type=heads
+* Animated graph https://2025.igem.wiki/ashesighana/hardware 
+
+
+### Engineering Cycle 
+
+* https://2025.igem.wiki/dtu-denmark/engineering
+* https://2025.igem.wiki/tau-israel/engineering
+
+
+## Styles 
+
+### Figure style 
+
+* https://2025.igem.wiki/ashesighana/contribution
+
+### Carousel Style 
+
+* https://2025.igem.wiki/dtu-denmark/model
+
+### Box style 
+
+* and hover animation https://2025.igem.wiki/ashesighana/measurement
+
+### Collapsible style 
+
+* https://2025.igem.wiki/ashesighana/measurement
+
+
+### Headings Style 
+
+* https://2025.igem.wiki/ashesighana/measurement
+
+
+### List Style
+
+* https://2025.igem.wiki/ashesighana/education
+
+### Sidebar style 
+
+* https://2025.igem.wiki/freiburg/description/
+
+### HP styles 
+
+* symbols https://2025.igem.wiki/marburg/human-practices#ihp
+
+
+## Find out how it works
+
+* Animation https://2025.igem.wiki/ashesighana/ 
 
  
   
